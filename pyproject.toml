@@ -8,12 +8,14 @@ version = "1.0.0"
 description = "Crystal alignment from back-scattering Laue images (ILL OrientExpress), all crystal systems"
 readme = "README.md"
 requires-python = ">=3.9"
+license = { text = "MIT" }
 authors = [{ name = "J. Ollivier (ILL)" }]
 keywords = ["Laue", "crystal orientation", "neutron", "OrientExpress", "ILL", "UB matrix"]
 classifiers = [
     "Programming Language :: Python :: 3",
     "Topic :: Scientific/Engineering :: Physics",
     "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
 ]
 dependencies = [
     "numpy>=1.21",
