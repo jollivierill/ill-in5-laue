@@ -357,7 +357,7 @@ goniometer axes of the instrument (Γ ≃ 0) and, more importantly, along those 
 the crystal support. The tilts Θ (about the beam) and Φ (perpendicular to
 the beam) give the corrections to apply on the support. After these
 corrections the orientation is good enough for a ToF or TAS spectrometer
-(runs 9105 and 9106, included in `tests/data`):
+(runs 9105 and 9106; see `tests/data/README.md` for these files):
 
 <img src="images/ybgg_9105_1-10.png" alt="9105" style="zoom:45%;" />
 

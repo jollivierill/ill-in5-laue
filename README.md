@@ -125,7 +125,7 @@ laueorient/        the package
   cli.py           command line (laue-orient)
 laue.py            version-0 compatible entry point
 examples/          scripts (OrientExpress YbGG, non-cubic, Mantid, doc figures)
-tests/             pytest suite + test data (NeXus images, CIF files)
+tests/             pytest suite + test data (CIF files; images not in git)
 docs/              user manual and figures
 legacy/            version 0 (kept for reference)
 LICENSE            MIT license
@@ -145,6 +145,9 @@ The tests check the following:
 * Extinctions from symmetry and from structure.
 * Exact agreement of the spot positions with the validated version 0.
 * The readers and the GUI (headless), including the marker styles.
+
+The OrientExpress images used by some tests are not in the repository (size).
+Without them those tests are skipped; see [tests/data/README.md](tests/data/README.md).
 
 ## License
 

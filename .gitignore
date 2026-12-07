@@ -10,3 +10,13 @@ dist/
 *.sav
 .vscode/
 .idea/
+
+# experimental data, kept out of the repository (see tests/data/README.md)
+tests/data/*.nxs
+tests/data/*.h5
+tests/data/*.hdf
+tests/data/*.jpg
+tests/data/*.jpeg
+tests/data/*.tif
+tests/data/*.tiff
+tests/Figures/
