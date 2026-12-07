@@ -25,6 +25,12 @@ dependencies = [
     "h5py>=3.0",
 ]
 
+[project.urls]
+Homepage = "https://github.com/jollivierill/ill-in5-laue"
+Documentation = "https://github.com/jollivierill/ill-in5-laue/blob/main/docs/user_manual.md"
+Issues = "https://github.com/jollivierill/ill-in5-laue/issues"
+Changelog = "https://github.com/jollivierill/ill-in5-laue/blob/main/CHANGELOG.md"
+
 [project.optional-dependencies]
 test = ["pytest>=7"]
 
