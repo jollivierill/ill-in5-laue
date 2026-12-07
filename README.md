@@ -36,7 +36,7 @@ the calculated spots (blue, area ∝ neutron intensity) sit on the measured ones
 Requirements: Python ≥ 3.9, `numpy`, `scipy`, `matplotlib`, `gemmi`, `h5py`.
 
 ```bash
-git clone <repository-url> ill-in5-laue
+git clone https://github.com/jollivierill/ill-in5-laue.git
 cd ill-in5-laue
 pip install -e .            # or: conda install -c conda-forge gemmi h5py scipy matplotlib
 ```
