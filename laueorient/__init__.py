@@ -1,6 +1,8 @@
 """
 laueorient: crystal alignment from back-scattering Laue images (ILL OrientExpress).
 
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+
 >>> from laueorient import Laue
 >>> tool = Laue(cif_file="crystal.cif", data_file="009105.nxs",
 ...             crystal_axes=([1, -1, 0], [1, 1, 1]))

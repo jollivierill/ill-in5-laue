@@ -5,6 +5,8 @@ Sliders rotate the crystal about the laboratory axes (Theta about the beam,
 Phi about the horizontal axis perpendicular to the beam, Gamma about the
 vertical) and change the detector distance. The brown disk marks the beam
 centre and can be dragged with the mouse.
+
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
 """
 from __future__ import annotations
 
@@ -44,6 +46,8 @@ def _fmt_indices(v) -> str:
 class Laue:
     """
     Interactive Laue orientation tool.
+
+    Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
 
     Parameters
     ----------

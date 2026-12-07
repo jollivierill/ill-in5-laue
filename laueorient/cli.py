@@ -7,7 +7,8 @@ from typing import List, Optional
 
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="laue-orient",
-                                description="Interactive Laue crystal alignment (OrientExpress).")
+                                description="Interactive Laue crystal alignment (OrientExpress).",
+                                epilog="Documentation: https://jollivierill.github.io/ill-in5-libs-docs/")
     p.add_argument("data_file", nargs="?", help="detector image (.nxs, .png, .jpg, ...)")
     p.add_argument("--cif", dest="cif_file", help="CIF file of the crystal")
     p.add_argument("--cell", type=float, nargs=6, metavar=("a", "b", "c", "al", "be", "ga"),

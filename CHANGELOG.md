@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+* `help()` texts (and `laue-orient --help`) point to the documentation site
+  https://jollivierill.github.io/ill-in5-libs-docs/.
+
 ## 1.0.0 — 2026-12-07
 
 Complete refactoring of version 0 (`laue.py` + `libs/eulerrotationslib.py`, now in `legacy/`).

@@ -8,6 +8,8 @@ Backward-compatible entry point (version 0 scripts keep working)::
                   crystal_axes=([1, -1, 0], [1, 1, 1]))
 
 The implementation lives in the :mod:`laueorient` package.
+
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
 """
 import os
 import sys
