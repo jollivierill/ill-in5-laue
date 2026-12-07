@@ -20,3 +20,8 @@ tests/data/*.jpeg
 tests/data/*.tif
 tests/data/*.tiff
 tests/Figures/
+
+# not distributed
+prompt.md
+README.assets/
+legacy/*.pdf

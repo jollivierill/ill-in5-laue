@@ -127,7 +127,7 @@ laue.py            version-0 compatible entry point
 examples/          scripts (OrientExpress YbGG, non-cubic, Mantid, doc figures)
 tests/             pytest suite + test data (CIF files; images not in git)
 docs/              user manual and figures
-legacy/            version 0 (kept for reference)
+legacy/            version 0 code (kept for reference)
 LICENSE            MIT license
 ```
 

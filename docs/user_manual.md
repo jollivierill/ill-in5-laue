@@ -333,26 +333,17 @@ Because OrientExpress works in back-scattering, the planes that reflect into
 the detector hole are −U: the central label reads (−1, 1, 0).
 
 The first image, supposed to have (1 −1 1) along **k**<sub>i</sub>, looked
-far off:
-
-<img src="../README.assets/90067_before_corrections.png" alt="before" style="zoom:30%;" />
-
-The expected axis was nevertheless found by rotating about the three axes.
-After the corrections, the calculated neutron intensities match the
-OrientExpress image:
-
-<img src="../README.assets/90067_after_corrections.png" alt="after" style="zoom:30%;" />
+far off. The expected axis was nevertheless found by rotating about the three
+axes. After the corrections, the calculated neutron intensities matched the
+OrientExpress image.
 
 The goniometers were off by 3° and 9°. The first thing to remove, however, was
 the −13.3° misalignment (Γ) of the crystal axes with respect to the
 goniometer axes.
 
 After the crystal was remounted on its support, the second axis in the plane
-was examined with `crystal_axes=([1, 1, -2], [1, 1, 1])`:
-
-<img src="../README.assets/90079_all-1773858557767-2.png" alt="90079" style="zoom:33%;" />
-
-Left: before corrections; right: after. The crystal axes are now along the
+was examined with `crystal_axes=([1, 1, -2], [1, 1, 1])`. After the
+corrections, the crystal axes were along the
 goniometer axes of the instrument (Γ ≃ 0) and, more importantly, along those of
 the crystal support. The tilts Θ (about the beam) and Φ (perpendicular to
 the beam) give the corrections to apply on the support. After these
