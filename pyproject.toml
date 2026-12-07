@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "laueorient"
+version = "1.0.0"
+description = "Crystal alignment from back-scattering Laue images (ILL OrientExpress), all crystal systems"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "J. Ollivier (ILL)" }]
+keywords = ["Laue", "crystal orientation", "neutron", "OrientExpress", "ILL", "UB matrix"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Intended Audience :: Science/Research",
+]
+dependencies = [
+    "numpy>=1.21",
+    "scipy>=1.7",
+    "matplotlib>=3.5",
+    "gemmi>=0.6",
+    "h5py>=3.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+laue-orient = "laueorient.cli:main"
+
+[tool.setuptools]
+packages = ["laueorient"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
