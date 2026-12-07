@@ -1,24 +1,5 @@
 # Changelog
 
-## Unreleased
-
-### New
-* New marker styles, chosen with `marker_style` (CLI `--marker-style`, with
-  `--size-scale`, `--spot-color` and `--spot-cmap`). The
-  **Markers** button cycles through them, and `set_marker_style()` /
-  `toggle_marker_style()` do the same from a script. Both draw all
-  calculated spots with the same size, which keeps crowded zone lines readable:
-  * `'alpha'`: one colour (`spot_color`), opacity grows with the intensity.
-    Weak spots stay faint, so many more spots can be drawn (`hkl_max=20`)
-    and the lines of Bragg spots appear.
-  * `'color'`: intensity shown by the colour (`spot_cmap`, default
-    `'plasma_r'`), with a small colour bar.
-
-### Changed
-* Spot labels larger (8 pt instead of 6, central label 10 pt), set by the new
-  `label_fontsize` parameter (CLI `--label-fontsize`); the overlap test scales with it.
-* Default `n_spots` raised from 1000 to 5000, so that `hkl_max=20` is not truncated.
-
 ## 1.0.0 — 2026-12-07
 
 Complete refactoring of version 0 (`laue.py` + `libs/eulerrotationslib.py`, now in `legacy/`).
@@ -43,9 +24,17 @@ Complete refactoring of version 0 (`laue.py` + `libs/eulerrotationslib.py`, now 
 * Detector distance read from the NeXus `horizontal` motor when not given.
 * Readers for both OrientExpress camera layouts, generic HDF5 files and pictures (png/jpg/tif).
   `silx` is no longer needed.
+* Marker styles (`marker_style`, CLI `--marker-style`, **Markers** button):
+  `'size'` (area grows with the intensity, default), `'alpha'` (same size,
+  opacity grows with the intensity: with `hkl_max=20` the lines of Bragg spots
+  appear) and `'color'` (same size, colour map `spot_cmap`, with a colour bar).
+  `spot_color`, `size_scale`; `set_marker_style()`, `toggle_marker_style()`.
+* Label font size `label_fontsize` (default 8 pt, CLI `--label-fontsize`).
 * Optional median despeckle, percentile grey-scale clipping.
 * Command line `laue-orient` / `python -m laueorient`.
-* `pyproject.toml`, pytest suite (45 tests), README, user manual, examples.
+* `pyproject.toml`, pytest suite (47 tests), README, user manual, examples, MIT license.
+  The experimental test images are not in the repository; the tests that need
+  them are skipped when they are missing (`tests/data/README.md`).
 
 ### Changed
 * Much faster: reflections and structure factors are computed once.
@@ -53,7 +42,8 @@ Complete refactoring of version 0 (`laue.py` + `libs/eulerrotationslib.py`, now 
   every slider move.
 * Spot intensities use |F|² (version 0: log|F| times an X-ray polarisation
   term). Marker sizes are normalised once, so they no longer rescale while rotating.
-* Labels: the most intense spots, overlaps skipped (version 0 merged spots with an O(N²) loop).
+* Labels: the most intense spots, overlaps skipped (version 0 merged spots with
+  an O(N²) loop); 8 pt instead of 6.
 * The central label is the lattice direction closest to the back-scattered beam.
 
 ### Fixed
