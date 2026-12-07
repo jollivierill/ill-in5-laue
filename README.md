@@ -151,7 +151,7 @@ Without them those tests are skipped; see [tests/data/README.md](tests/data/READ
 
 ## License
 
-[MIT](LICENSE).
+[MIT](LICENSE), © 2026 Institut Laue-Langevin (ILL).
 
 ## Credits
 
