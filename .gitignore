@@ -22,6 +22,6 @@ tests/data/*.tiff
 tests/Figures/
 
 # not distributed
-prompt.md
+prompt*.md
 README.assets/
 legacy/*.pdf
