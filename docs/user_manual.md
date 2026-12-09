@@ -499,3 +499,7 @@ The test suite (`pytest`, 47 tests) checks the following:
   tilt; no magnetic reflections.
 * The detector size defines the image extent. The pixel size stored in the
   NeXus files (1 × 1) is not used.
+
+---
+
+<sub>This version was written with the help of Claude Opus 5.5 (Anthropic), an AI assistant.</sub>
