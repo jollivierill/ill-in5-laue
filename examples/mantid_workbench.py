@@ -1,6 +1,8 @@
 """
 Typical use from the Mantid workbench script editor (the figure stays interactive).
 
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+
 Adapt the paths; the experiment raw data are read-only.
 """
 import os

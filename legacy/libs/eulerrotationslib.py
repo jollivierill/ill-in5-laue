@@ -3,6 +3,8 @@
 an initial axes orientation guess (U // ki and W vertical), a detector distance, a detector size (OrientEprss by default),
 a 'small molecule" as given by `gemmi` to compute the Bragg spot positions and the intensities and a additional rotation.
 If no cif file, the lattice paramters (a,b,c) are 2pi and neutron intensities are not computed.
+
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
 """
 import sys
 from numpy import (array,pi,finfo,float32,argsort,abs,sin,cos, matrix, log, \

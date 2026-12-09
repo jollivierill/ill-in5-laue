@@ -1,6 +1,8 @@
 """
 Non-cubic crystals: tetragonal from a CIF, hexagonal and monoclinic from parameters.
 Simulation only (no image). Run from the repository root.
+
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
 """
 import os
 import sys

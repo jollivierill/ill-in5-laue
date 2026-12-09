@@ -1,6 +1,8 @@
 """
 YbGG (Yb3Ga5O12, Ia-3d, cubic) on OrientExpress, experiment 4-05-915 (cycle 251).
 
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+
 Run from the repository root:   python examples/ybgg_orientexpress.py
 """
 import os

@@ -1,4 +1,7 @@
-"""Regenerate the figures of docs/images (run from the repository root)."""
+"""Regenerate the figures of docs/images (run from the repository root).
+
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+"""
 import os
 import sys
 

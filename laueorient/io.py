@@ -1,6 +1,8 @@
 """
 Reading Laue detector images.
 
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+
 * OrientExpress NeXus files (``.nxs``, HDF5) written at the ILL. Two layouts are
   known: ``entry0/data/CameraDetector_data`` (Psl camera) and
   ``entry0/instrument/detector/data1`` (Zwo camera). Other HDF5 files are

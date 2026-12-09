@@ -1,3 +1,7 @@
+"""Version 0 of the Laue alignment tool, kept for reference: use ``laueorient``.
+
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+"""
 from numpy import rad2deg, pi, where, vstack, log
 import gemmi as gem
 from matplotlib.pyplot import subplots

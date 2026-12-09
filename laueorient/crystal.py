@@ -1,6 +1,8 @@
 """
 Crystal description: unit cell, space group and (optionally) atomic structure.
 
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+
 Everything crystallographic goes through `gemmi`, so that every crystal system
 (triclinic ... cubic, including rhombohedral and hexagonal settings) is handled
 the same way.

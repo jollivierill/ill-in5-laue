@@ -1,3 +1,7 @@
+"""Shared pytest set-up: Agg backend, repository on the path, test data files.
+
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+"""
 import os
 import sys
 

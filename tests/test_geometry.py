@@ -1,3 +1,7 @@
+"""Unit tests of :mod:`laueorient.geometry`.
+
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+"""
 import numpy as np
 import pytest
 from scipy.spatial.transform import Rotation

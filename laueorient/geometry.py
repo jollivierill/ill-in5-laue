@@ -1,6 +1,8 @@
 """
 Laboratory geometry of a back-scattering Laue camera (OrientExpress-like).
 
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+
 Laboratory frame
 ----------------
 x  along the incident beam k_i (from the source to the sample),

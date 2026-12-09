@@ -1,3 +1,7 @@
+"""Unit tests of :mod:`laueorient.io` and of the window (:mod:`laueorient.gui`).
+
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+"""
 import os
 
 import h5py

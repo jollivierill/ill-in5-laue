@@ -1,6 +1,8 @@
 """
 Laue pattern simulation (no graphics).
 
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+
 A Laue *spot* corresponds to a *direction* of the reciprocal lattice: all the
 harmonics n*(h, k, l) of a primitive (coprime) triplet (h, k, l) are reflected
 in the same direction (by different wavelengths lambda/n) and superpose.

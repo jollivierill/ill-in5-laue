@@ -1,3 +1,7 @@
+"""Version-0 interface (``import laue``) in Mantid Workbench: YbGG image from OrientExpress.
+
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+"""
 # import mantid algorithms, numpy and matplotlib
 from mantid.simpleapi import config
 import numpy as np
@@ -5,8 +9,7 @@ import matplotlib.pyplot as plt
 import matplotlib
 import os
 import sys
-sys.path.append("/home/ollivier/serhome/Gits/mantid-scripts/IN5/Utils/singlecrystals/laue/")
-# sys.path.append("/Users/ollivier/Gits/mantid-scripts/IN5/Utils/singlecrystals/laue/")
+sys.path.append("/path/to/ill-in5-laue")       # <- this repository
 import laue as lib
 from importlib import reload
 reload(lib)

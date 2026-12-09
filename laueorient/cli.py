@@ -1,4 +1,7 @@
-"""Command line: ``laue-orient image.nxs --cif crystal.cif -U 1 -1 0 -W 1 1 1``."""
+"""Command line: ``laue-orient image.nxs --cif crystal.cif -U 1 -1 0 -W 1 1 1``.
+
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+"""
 from __future__ import annotations
 
 import argparse
